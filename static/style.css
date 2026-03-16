@@ -1,0 +1,167 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero-section {
+    background: #ffe6ef;
+    padding: 80px 0;
+}
+
+.hero-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #c2185b;
+}
+
+.btn-pink {
+    background: #e91e63;
+    color: white;
+}
+
+.features {
+    background: #f8f8f8;
+    padding: 40px 0;
+}
+
+.products {
+    padding: 60px 0;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.contact-section {
+    padding: 60px 0;
+    background: #fff0f5;
+}
+
+.footer {
+    background: #222;
+    color: white;
+    padding: 20px 0;
+}
+
+.footer a {
+    color: #ffb6c1;
+    text-decoration: none;
+}
+/* Auth Pages Background */
+.auth-bg {
+    background: linear-gradient(to right, #ffe6ef, #fff0f5);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Login/Register Card */
+.auth-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.dashboard-card {
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: scale(1.05);
+}
+
+/* ================= DASHBOARD CSS ================= */
+
+/* Sidebar */
+
+/* .sidebar {
+    height: 100vh;
+    background: #1c1c1c;
+    padding-top: 20px;
+    
+}
+
+.logo {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #e91e63;
+}
+
+.logout {
+    background: #dc3545;
+} */
+
+/* Sidebar Sticky Fix */
+
+.sidebar {
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 220px;
+    background: #1c1c1c;
+    padding-top: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #e91e63;
+}
+
+.logout {
+    background: #dc3545;
+}
+
+/* Content shift because sidebar fixed */
+
+.content {
+    margin-left: 220px;
+    padding: 40px;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+
+/* Main Content */
+
+.content {
+    padding: 40px;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.subtitle {
+    color: gray;
+}
+
+/* Cards */
+
+.card-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
